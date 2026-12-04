@@ -2,25 +2,25 @@ class ScriptlingSlim < Formula
 	desc "Scriptling without the database plugins compiled in (use scriptling-plugins)"
 	homepage "https://github.com/paularlott/scriptling"
 	license "MIT"
-	version "0.45.3"
+	version "0.46.0"
 	conflicts_with "scriptling", because: "both install a scriptling binary"
 	conflicts_with "scriptling-onepassword", because: "both install a scriptling binary"
 	conflicts_with "scriptling-slim-onepassword", because: "both install a scriptling binary"
 	if OS.mac?
 		if Hardware::CPU.arm?
 			url "https://github.com/paularlott/scriptling/releases/download/v#{version}/scriptling-slim-darwin-arm64.zip"
-			sha256 "c23e0bdc4e5adc4ff86d99203a4fc73432ed8c7f97556ac203f0a44daa46b49a"
+			sha256 "4f81d7f94b0bda3c391854ad3dde546150868413bf262a884e2d5ebb71ae827b"
 		else
 			url "https://github.com/paularlott/scriptling/releases/download/v#{version}/scriptling-slim-darwin-amd64.zip"
-			sha256 "e22c94865861c964a678b883a13d34b749a9e607676785489897fa2047ef0269"
+			sha256 "ea0591517a65e727b9f18a236716e2f2bee0dab94ef3acd460a57c7245df1ba6"
 		end
 	elsif OS.linux?
 		if Hardware::CPU.arm?
 			url "https://github.com/paularlott/scriptling/releases/download/v#{version}/scriptling-slim-linux-arm64.zip"
-			sha256 "aee2e9cafdb72bbb143ec8fe07a3bbb36248c3ea049f8f0ad7f935338b62445d"
+			sha256 "f0357a22e2ac02b17b13cbda1840c956c2a9d023dc4ad19569119e92367a0902"
 		else
 			url "https://github.com/paularlott/scriptling/releases/download/v#{version}/scriptling-slim-linux-amd64.zip"
-			sha256 "7dbebf65ffa4d0d755661373aacaa066ba8f68341e45396045b0d27d038a4f03"
+			sha256 "51e316991a4ce02c9f94609cd923d537768c17087d2881cb465a4be03f6be81e"
 		end
 	end
 
