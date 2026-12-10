@@ -2,25 +2,25 @@ class Scriptling < Formula
 	desc "A powerful scripting language with Python-like syntax and database plugins built in"
 	homepage "https://github.com/paularlott/scriptling"
 	license "MIT"
-	version "0.46.0"
+	version "0.46.1"
 	conflicts_with "scriptling-slim", because: "both install a scriptling binary"
 	conflicts_with "scriptling-onepassword", because: "both install a scriptling binary"
 	conflicts_with "scriptling-slim-onepassword", because: "both install a scriptling binary"
 	if OS.mac?
 		if Hardware::CPU.arm?
 			url "https://github.com/paularlott/scriptling/releases/download/v#{version}/scriptling-darwin-arm64.zip"
-			sha256 "7c00ff56c5f0b88746df9983f45206874212794c00804d6c958afa1249031593"
+			sha256 "a42ca40d4afd896217e2a769aa4bfaac1ce21e8ca3580f813f53d2869e9ae5cf"
 		else
 			url "https://github.com/paularlott/scriptling/releases/download/v#{version}/scriptling-darwin-amd64.zip"
-			sha256 "8cb1b71301efa0f35d1dd565503391126677bccdb7220fcc41cacd5815f582dc"
+			sha256 "f72f9d5398a6f1f084302df46f74b557df8d29f8c52befbcb446c36bdc1d8ce9"
 		end
 	elsif OS.linux?
 		if Hardware::CPU.arm?
 			url "https://github.com/paularlott/scriptling/releases/download/v#{version}/scriptling-linux-arm64.zip"
-			sha256 "c770ab7c15a775c5f90e0afd31852d807578c1384ed0732cb9ed7621c392bb03"
+			sha256 "3273990b9bc8520114e57a9c8e715104c39db93cf8bb46d51bc21b3c5d29b2cc"
 		else
 			url "https://github.com/paularlott/scriptling/releases/download/v#{version}/scriptling-linux-amd64.zip"
-			sha256 "0378822db198582aea01f5f52be67baa5d724d0842d1d7f4de841f9945cd6aa3"
+			sha256 "fabbb2479476ba674e8c3b969798991807d23193420748ecd70f93abcc00f746"
 		end
 	end
 
