@@ -2,25 +2,25 @@ class ScriptlingSlimOnepassword < Formula
 	desc "Scriptling with 1Password service accounts built in, without the database plugins"
 	homepage "https://github.com/paularlott/scriptling"
 	license "MIT"
-	version "0.46.1"
+	version "0.46.2"
 	conflicts_with "scriptling", because: "both install a scriptling binary"
 	conflicts_with "scriptling-slim", because: "both install a scriptling binary"
 	conflicts_with "scriptling-onepassword", because: "both install a scriptling binary"
 	if OS.mac?
 		if Hardware::CPU.arm?
 			url "https://github.com/paularlott/scriptling/releases/download/v#{version}/scriptling-slim-onepassword-darwin-arm64.zip"
-			sha256 "a3a1ab459afb46561f75f20d28aac36f2c44eeb93bc32ad892670bb9e4333413"
+			sha256 "a8b15e496d9986e3ea966c3e6163ed6752cf9a236c659ec061a0c62271afeee5"
 		else
 			url "https://github.com/paularlott/scriptling/releases/download/v#{version}/scriptling-slim-onepassword-darwin-amd64.zip"
-			sha256 "ec086ec74923615218f256a1b7102bdea85d791e7c8189aba721ec7ca04435c5"
+			sha256 "0c2b0b6796671dbcaeafae961df108237cd2684cc53e3907ced74c1430900a6f"
 		end
 	elsif OS.linux?
 		if Hardware::CPU.arm?
 			url "https://github.com/paularlott/scriptling/releases/download/v#{version}/scriptling-slim-onepassword-linux-arm64.zip"
-			sha256 "b983a9cc1aa87c4fdf19d266889a1066b757a9f533a2d9899a24d24ebae88311"
+			sha256 "6a066591fc0ea1522648f2f38a9649a5085c8dc74db81ff70e12c0a789646c71"
 		else
 			url "https://github.com/paularlott/scriptling/releases/download/v#{version}/scriptling-slim-onepassword-linux-amd64.zip"
-			sha256 "21e0e0a0935efe41cc9535341aa1beabb184e1d11f78f76230db984420bf6192"
+			sha256 "cd0315d2f4e0d720a1558d8f2f3c59e9bffc75488995216fbf20f2b3fb40b78c"
 		end
 	end
 

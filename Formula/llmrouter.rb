@@ -2,27 +2,27 @@ class Llmrouter < Formula
 	desc "A unified gateway that aggregates multiple LLM providers behind a single endpoint"
 	homepage "https://github.com/paularlott/llmrouter"
 	license "MIT"
-	version "0.18.2"
+	version "0.18.3"
 
 	on_macos do
 		on_arm do
 			url "https://github.com/paularlott/llmrouter/releases/download/v#{version}/llmrouter-darwin-arm64.zip"
-			sha256 "a49334cd2d6cdffb08fb36fead671f4985d9f9cd4d68125fd199bd2cd9b011b6"
+			sha256 "875b1384cc47f18704242db5608a30c033d80af4f2c6f96161eb7d54eda0c430"
 		end
 		on_intel do
 			url "https://github.com/paularlott/llmrouter/releases/download/v#{version}/llmrouter-darwin-amd64.zip"
-			sha256 "c3a78ca5dc6fdb55f0ab748614c90b839f372e43323bd2e9ee8f8c0fcc54dc2c"
+			sha256 "b8713ad90a49be7327728923f56be0fed86ffd635057e25f26b653c19ee2584f"
 		end
 	end
 
 	on_linux do
 		on_arm do
 			url "https://github.com/paularlott/llmrouter/releases/download/v#{version}/llmrouter-linux-arm64.zip"
-			sha256 "38e4c37ef13d40d7d1f9f2caab3ccb3fd640cd01fa152ca060bf32cdcb15e5e1"
+			sha256 "121debd49e2d104b8ee21adc5e1177252fbb48e1bc354099a221811231aafb41"
 		end
 		on_intel do
 			url "https://github.com/paularlott/llmrouter/releases/download/v#{version}/llmrouter-linux-amd64.zip"
-			sha256 "27d86c5eab939ec19d63c45fa7a26b130572bf9f3adfcfdbbab5672e2a6f5692"
+			sha256 "fc9b51c4d14c1bbe9da46479c911c1c58e0515ceb32ee604b354345a7c30b4b3"
 		end
 	end
 

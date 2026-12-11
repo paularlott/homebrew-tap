@@ -2,22 +2,22 @@ class ScriptlingPlugins < Formula
 	desc "Database plugins for Scriptling (sqlite, sql, valkey, badger)"
 	homepage "https://github.com/paularlott/scriptling"
 	license "MIT"
-	version "0.46.1"
+	version "0.46.2"
 	if OS.mac?
 		if Hardware::CPU.arm?
 			url "https://github.com/paularlott/scriptling/releases/download/v#{version}/plugins-darwin-arm64.zip"
-			sha256 "9e43d53a7f7d1c732a822c9bbdd096dfed1905aed6efc28b04cd4883853c217b"
+			sha256 "5677c86c07a4760f430ebd98512f8f4ab3f5da38e14ae2df8aacba1e8ac704d9"
 		else
 			url "https://github.com/paularlott/scriptling/releases/download/v#{version}/plugins-darwin-amd64.zip"
-			sha256 "ed00aaab869167d8c4d87f0c516ec5d61524d13dba189d3d8d2509d0147ac24f"
+			sha256 "cc3169908c99c1f64d108ed594fc9dff4bfc646aec0f65e867fdf4879cb7e62a"
 		end
 	elsif OS.linux?
 		if Hardware::CPU.arm?
 			url "https://github.com/paularlott/scriptling/releases/download/v#{version}/plugins-linux-arm64.zip"
-			sha256 "0ccce0d275deff99bb2adb78dcc209df46940ad631fbc9a1a78d135931914b5d"
+			sha256 "a3025e16bb2bb7ba073a7d514966ebec17d2f468ce3d471a417be33683b6abd7"
 		else
 			url "https://github.com/paularlott/scriptling/releases/download/v#{version}/plugins-linux-amd64.zip"
-			sha256 "f69f00935c1914f8f261fffa802b7107469dcbb4779bf14d17de59cd599a02d2"
+			sha256 "3903ca4c15db862462c8791ff15ccaeaa45ace639008527c40ca23cbbbe1d0bc"
 		end
 	end
 

@@ -1,12 +1,12 @@
 cask "knot" do
-	version "0.48.2"
+	version "0.48.3"
 
 	on_arm do
-		sha256 "8d7625b885b55c628efee9041511560bd94e52fa8751e94c4328e30eb26917d6"
+		sha256 "5026e7a8082d587c2bc1577e3191b7e913bbb893da8e3d4e134c6808d7f80cd7"
 		url "https://github.com/paularlott/knot/releases/download/v#{version}/knot_darwin_arm64.zip"
 	end
 	on_intel do
-		sha256 "a47dbb729b329b88818491030f7a8ececa3837415ace6cfb13b2f946552badd1"
+		sha256 "d4a5adb152e80ffa1d32f0ec643afb852baf53bbd311ada7923cd2f4ad4e24ea"
 		url "https://github.com/paularlott/knot/releases/download/v#{version}/knot_darwin_amd64.zip"
 	end
 

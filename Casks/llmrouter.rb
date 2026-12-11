@@ -1,12 +1,12 @@
 cask "llmrouter" do
-	version "0.18.2"
+	version "0.18.3"
 
 	on_arm do
-		sha256 "a49334cd2d6cdffb08fb36fead671f4985d9f9cd4d68125fd199bd2cd9b011b6"
+		sha256 "875b1384cc47f18704242db5608a30c033d80af4f2c6f96161eb7d54eda0c430"
 		url "https://github.com/paularlott/llmrouter/releases/download/v#{version}/llmrouter-darwin-arm64.zip"
 	end
 	on_intel do
-		sha256 "c3a78ca5dc6fdb55f0ab748614c90b839f372e43323bd2e9ee8f8c0fcc54dc2c"
+		sha256 "b8713ad90a49be7327728923f56be0fed86ffd635057e25f26b653c19ee2584f"
 		url "https://github.com/paularlott/llmrouter/releases/download/v#{version}/llmrouter-darwin-amd64.zip"
 	end
 

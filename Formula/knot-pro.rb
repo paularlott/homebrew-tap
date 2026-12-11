@@ -2,27 +2,27 @@ class KnotPro < Formula
 	desc "Knot Pro - commercial version of the cloud development environment manager"
 	homepage "https://getknot.dev"
 	license "All rights reserved"
-	version "0.48.2"
+	version "0.48.3"
   conflicts_with "knot", because: "knot is the open-source version of knot-pro and cannot be installed alongside the pro version"
 	on_macos do
 		on_arm do
 			url "https://github.com/paularlott/knot-pro/releases/download/v#{version}/knot_darwin_arm64.zip"
-			sha256 "79a1249da38c02a9c5817c11d659aad12439b85c61661618be48b287aba0a252"
+			sha256 "9b09cac5c75970a5a9c967cc506265944dfc0aaf513536bdc8fb83e7939f32f5"
 		end
 		on_intel do
 			url "https://github.com/paularlott/knot-pro/releases/download/v#{version}/knot_darwin_amd64.zip"
-			sha256 "237f49176c06920d79c2153ead215d5c7b091b623f7f0e00b99753c48bf6105b"
+			sha256 "17f93080b6c318632863cb7a217bfd910e5cbcdd5dbc5e4ed639e9145f92af0e"
 		end
 	end
 
 	on_linux do
 		on_arm do
 			url "https://github.com/paularlott/knot-pro/releases/download/v#{version}/knot_linux_arm64.zip"
-			sha256 "21fcbf81791c106074b76b97c074e974e53334a783501913b684e9a7a8ffed39"
+			sha256 "f0417d1d705284ce9f720d3255252f76eb9487cc83f0d9f1516245d06f3dfd84"
 		end
 		on_intel do
 			url "https://github.com/paularlott/knot-pro/releases/download/v#{version}/knot_linux_amd64.zip"
-			sha256 "b01ab75d976774a3c70090b69fdc9888817a26c1a17d133c0e3d7a236cfd3036"
+			sha256 "676854e9e51d37644c9980387363bbe4dc10de9289d612f830e25afe9fdab79c"
 		end
 	end
 
